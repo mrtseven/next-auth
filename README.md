@@ -2,6 +2,16 @@
 
 A modern authentication system built with Next.js, TypeScript, and SCSS modules.
 
+<br />
+<p align="center">
+    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Reactjs" />
+    <img src="https://img.shields.io/badge/Next%20JS-20232A?style=for-the-badge&logo=nextdotjs&logoColor=fefefe" alt="HTML5" /> 
+    <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="Javascript" />
+    <img src="https://img.shields.io/badge/imrt.dev-20232A?style=for-the-badge&logo=dailydotdev&logoColor=00faf5" alt="Programmer MRT" />
+</p>
+
+ <h3 align="center"><a href="https://professional-portfolio-mrt.vercel.app/en/"><strong>« Try the demo here »</strong></a></h3>
+
 ## Features
 
 - 🔐 Authentication flow with phone number validation
@@ -82,7 +92,10 @@ src/
 - `npm run build` - Build for production
 - `npm run start` - Start production server
 - `npm run lint` - Run ESLint
+ 
+ ## Contact
 
-## Demo
+If you want to contact me, you can reach me through below handles.
 
-This is a demonstration project that uses fake user data from the Random User API. The phone number validation is for Iranian mobile numbers but doesn't affect the actual login process.
+[![linkedin](https://img.shields.io/badge/MohammadReza_tabari_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrtseven/)
+[![Github](https://img.shields.io/badge/Mohammad_Reza_Tabari_Github-20232A?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/mrtseven/)
