@@ -6,11 +6,11 @@ A modern authentication system built with Next.js, TypeScript, and SCSS modules.
 <p align="center">
     <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Reactjs" />
     <img src="https://img.shields.io/badge/Next%20JS-20232A?style=for-the-badge&logo=nextdotjs&logoColor=fefefe" alt="HTML5" /> 
-    <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="Javascript" />
+    <img src="https://img.shields.io/badge/TypeScript-323232?style=for-the-badge&logo=typescript&logoColor=00e7ff" alt="Type Script" />
     <img src="https://img.shields.io/badge/imrt.dev-20232A?style=for-the-badge&logo=dailydotdev&logoColor=00faf5" alt="Programmer MRT" />
 </p>
 
- <h3 align="center"><a href="https://professional-portfolio-mrt.vercel.app/en/"><strong>« Try the demo here »</strong></a></h3>
+ <h3 align="center"><a href="https://next-auth-by-mrt.vercel.app/"><strong>« Try the demo here »</strong></a></h3>
 
 ## Features
 
